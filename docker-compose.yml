@@ -1,0 +1,12 @@
+services:
+  pb-delivery:
+    build: .
+    container_name: pb-delivery-booking
+    ports:
+      - "3001:3001"
+    volumes:
+      - pb-data:/data
+    restart: unless-stopped
+
+volumes:
+  pb-data:
